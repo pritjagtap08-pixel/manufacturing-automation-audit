@@ -80,5 +80,5 @@
       frame.remove();
       sendForm.remove();
     }, 20000);
-  });
+  }, true);
 })();
